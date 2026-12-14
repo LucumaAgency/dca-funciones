@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DCA · Funciones de la web
  * Description: Funciones propias de depasconandres.com. Cada función vive en su archivo dentro de /inc.
- * Version: 1.1.0
+ * Version: 1.2.0
  * Author: Lucuma Agency
  */
 
