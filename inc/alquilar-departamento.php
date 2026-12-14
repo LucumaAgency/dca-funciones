@@ -30,7 +30,7 @@ add_filter(
 	'seopress_social_og_type',
 	function ( $html ) {
 		if ( is_page( 'alquilar-departamento' ) ) {
-			return '<meta property="og:type" content="website">' . "\n";
+			return '<meta property="og:type" content="website">';
 		}
 		return $html;
 	}
